@@ -1,5 +1,3 @@
-version: "3.7"
-
 services:
   keycloak:
     container_name: keycloak_app
